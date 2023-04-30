@@ -47,6 +47,6 @@
 <br>
 <div >
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327992-04beecf6-9007-4a61-b636-5007b945efb4.jpg'>
-<p><b>Katleho Moeletsi</b><a href=''>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
+<p><b>Katleho Moeletsiiiiii</b><a href=''>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
 </div>
 
