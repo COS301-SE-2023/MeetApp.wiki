@@ -1,6 +1,6 @@
 # Team Profiles
 
-<div  style="width: 600px; height: 250px; background-color: pink;">
+<div  style="width: 600px; height: 250px; color: pink;">
 <img border-radius='50%' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327605-34795cc4-894e-4689-90c7-e453c7cbb468.jpg'>
 <p><b>Jacob Mahloko</b> <a href='https://github.com/Jacob-Mahloko'>(Github)</a>,<a href='https://www.linkedin.com/in/jacob-mahloko-6a80b6205/'>(LinkedIn)</a></p>  I am the project manager for our team. 
 </div>
