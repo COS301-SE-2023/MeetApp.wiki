@@ -35,8 +35,8 @@
 <br>
 <br>
 <div align='left'>
-<img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328040-e57abd17-b3dc-4a4c-a1ab-45862ac78bfd.jpg'>
-<p><b>Shiluvelo Makhubele</b><a href=''>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
+<img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327992-04beecf6-9007-4a61-b636-5007b945efb4.jpg'>
+<p><b>Katleho Moeletsi</b><a href='https://github.com/KatlehoMoeletsi'>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
 </div>
 <br>
 <br>
@@ -46,7 +46,7 @@
 <br>
 <br>
 <div >
-<img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327992-04beecf6-9007-4a61-b636-5007b945efb4.jpg'>
-<p><b>Katleho Moeletsi</b><a href='https://github.com/KatlehoMoeletsi'>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
+<img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328040-e57abd17-b3dc-4a4c-a1ab-45862ac78bfd.jpg'>
+<p><b>Shiluvelo Makhubele</b><a href=''>(Github)</a>,<a href=''>(LinkedIn)</a></p> - write text here </p>
 </div>
 
