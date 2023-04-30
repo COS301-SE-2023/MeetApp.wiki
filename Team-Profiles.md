@@ -1,4 +1,9 @@
 # Team Profiles
+<style>
+  body {
+    background-color: #FF0000;
+  }
+</style>
 
 <div  style="width: 600px; height: 250px; color: pink;">
 <img border-radius='50%' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327605-34795cc4-894e-4689-90c7-e453c7cbb468.jpg'>
