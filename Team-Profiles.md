@@ -4,7 +4,7 @@
 
 <div  style="width: 600px; height: 250px; color: pink;">
 <img border-radius='50%' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327605-34795cc4-894e-4689-90c7-e453c7cbb468.jpg'>
-<p><b>Jacob Mahloko</b> </p>  I am the project manager for our team. 
+<p><b>Jacob Mahloko (Team Lead)</b> </p>  I'm a third-year computer science and data science major, with interests in software engineering, cybersecurity, and data engineering. I'm passionate about using technology to solve complex problems and create innovative solutions. As an aspiring full stack developer, I'm always seeking to expand my knowledge and skills, and I'm eager to collaborate with others on cutting-edge projects
 </div>
 <br>
 <br>
