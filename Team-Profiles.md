@@ -17,7 +17,7 @@
 
 <div  align='left' width='600' height='250'>
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328044-01538bef-79e2-4ba7-9e47-f2f454b7c387.jpg'>
-<p><b>Lesedi Mokonyama</b></p> write text here 
+<p><b>Lesedi Mokonyama</b></p> I'm a final year BSc Information and Knowledge Systems student who has a knack for web development (more specifically backend development). Learning new technologies and dipping my feet in other aspects of programming is what keeps me going!
 </div>
 
 <br>
