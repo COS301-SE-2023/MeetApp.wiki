@@ -32,7 +32,7 @@
 
 <div align='left'>
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328043-516a17c4-ac96-4382-80f7-34c5e25dfaf7.jpg'>
-<p><b>Akani Hlungwani</b></p> write text here 
+<p><b>Akani Hlungwani</b></p> I am a computer science student who has the willingness to learn new technologies and approaches to solving problems. Always there to help in whatever is needed even if I don't understand or I'm not proficient in that task. I never let setbacks stop my progress. I'm always trying to approve technically in programming languages that I have been exposed to like Java, Python , C++ and web development languages
 </div>
 <br>
 <br>
