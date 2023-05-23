@@ -13,9 +13,7 @@
 <br>
 
 
-[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](
-https://github.com/AkaniHlungwani)[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](
-https://www.linkedin.com/in/akani-hlungwani-a97571274/)
+[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")]()[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]()
 
 <div  align='left' width='600' height='250'>
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328044-01538bef-79e2-4ba7-9e47-f2f454b7c387.jpg'>
@@ -30,7 +28,9 @@ https://www.linkedin.com/in/akani-hlungwani-a97571274/)
 <br>
 <br>
 
-[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")]()[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]()
+[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](
+https://github.com/AkaniHlungwani)[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](
+https://www.linkedin.com/in/akani-hlungwani-a97571274/)
 
 <div align='left'>
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328043-516a17c4-ac96-4382-80f7-34c5e25dfaf7.jpg'>
