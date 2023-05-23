@@ -60,6 +60,7 @@
 [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")]()[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]()
 
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235328040-e57abd17-b3dc-4a4c-a1ab-45862ac78bfd.jpg'>
-<p><b>Shiluvelo Makhubele</b></p> write text here </p>
+<p><b>Shiluvelo Makhubele</b></p> As a final year computer science student, I am a passionate and determined individual with a deep interest in the world of technology. Throughout my academic journey, I have acquired a diverse range of skills and knowledge in programming, algorithms, software development, and more.
+I have actively engaged in challenging coursework, exploring both theoretical concepts and practical applications. Through various projects and assignments, I have gained hands-on experience, developing software solutions and tackling real-world problems.</p>
 </div>
 
