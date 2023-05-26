@@ -48,7 +48,7 @@ https://www.linkedin.com/in/akani-hlungwani-a97571274/)
 
 <div align='left'>
 <img align='left' width='150' align='left' height='150' src='https://user-images.githubusercontent.com/114677637/235327992-04beecf6-9007-4a61-b636-5007b945efb4.jpg'>
-<p><b>Katleho Moeletsi</b></p>  I am an analytically minded individual. My main interests are in handling large datasets and the design of their structure as well as schema. I am  currently improving my knowledge of relational and non-relational database knowledge. I have touched on many programming languages and frameworks throughout my studies but by the looks of things my main strengths are in Java, Python/R/Scala Programming (intermediate) , Flask/Django framework. 
+<p><b>Katleho Moeletsi</b></p>  I am an analytically minded individual. My main interests are in handling large datasets and the design of their structure as well as schema. I am  currently improving my knowledge of relational and non-relational databases. I have touched on many programming languages and frameworks throughout my studies but by the looks of things my main strengths are in Java, Python/R/Scala Programming (intermediate) , Flask/Django framework. 
 </div>
 <br>
 <br>
